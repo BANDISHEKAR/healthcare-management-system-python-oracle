@@ -1,0 +1,38 @@
+Hospital Management System Build Test Report
+==================================================
+
+No .env/.env.example files: PASS
+No empty files: PASS
+
+Python syntax compile test:
+- PASS: config/__init__.py
+- PASS: config/db_connection.py
+- PASS: main.py
+- PASS: modules/__init__.py
+- PASS: modules/appointment/__init__.py
+- PASS: modules/appointment/appointment.py
+- PASS: modules/billing/__init__.py
+- PASS: modules/billing/billing.py
+- PASS: modules/consultation/__init__.py
+- PASS: modules/consultation/consultation.py
+- PASS: modules/doctor/__init__.py
+- PASS: modules/doctor/doctor_management.py
+- PASS: modules/import_export/__init__.py
+- PASS: modules/import_export/import_export.py
+- PASS: modules/patient/__init__.py
+- PASS: modules/patient/patient_management.py
+- PASS: modules/reports/__init__.py
+- PASS: modules/reports/reports.py
+
+Safe import test with oracledb stub:
+- PASS: main
+- PASS: config.db_connection
+- PASS: modules.appointment.appointment
+- PASS: modules.billing.billing
+- PASS: modules.consultation.consultation
+- PASS: modules.doctor.doctor_management
+- PASS: modules.import_export.import_export
+- PASS: modules.patient.patient_management
+- PASS: modules.reports.reports
+
+Live Oracle DB connection test: NOT RUN in this sandbox because the environment does not provide the oracledb package and may not have access to the remote Oracle host. The project is prepared to use the DB details inside config/db_connection.py on your machine.

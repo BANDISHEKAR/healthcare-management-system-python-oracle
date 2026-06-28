@@ -1,0 +1,15 @@
+[
+  {
+    "PATIENT_ID": "P001",
+    "PATIENT_NAME": "Ravi Kumar",
+    "AGE": 28,
+    "GENDER": "Male",
+    "PHONE": "9000000101",
+    "EMAIL": "ravi.kumar@example.com",
+    "ADDRESS": "MG Road",
+    "CITY": "Bengaluru",
+    "BLOOD_GROUP": "O+",
+    "EMERGENCY_CONTACT": "9000001101",
+    "REGISTRATION_DATE": "28-06-2026"
+  }
+]
